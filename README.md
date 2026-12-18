@@ -10,7 +10,7 @@ Portable Agent Plugins v1 package connecting Hermes Agent to Kling AI's official
 - **Bundled Skills (`skills/`)**:
   - `kling-ai`: Core routing, OAuth/billing confirmation rules, Elements, saved voices, motion library, uploads, task tracking (`query_tasks`), and audio stem downloads.
   - `kling-ai-generate-image`: Image prompt construction, generation, and editing workflows.
-  - `kling-ai-generate-video`: Video prompts, storyboards, HDR settings, text-to-video, image-to-video, 480p-to-1080p draft upgrade (`draft_to_final_video`), omni-reference, keyframe, and motion-control workflows.
+  - `kling-ai-generate-video`: **可灵 4.5 Preview（Kling 4.5 Preview：`kling-video-v4_5_preview`）** 3–45s 长视频、16K-token 复杂提示词、**480p 样片 → 1080p 升级（`draft_to_final_video`）**、4.0 / Flash、全能参考 Omni-Ref 与动作控制工作流。
   - `kling-ai-generate-audio`: Text-to-audio and audio-edit workflows (Kling Audio 1.0).
 
 ## Installation in Hermes Agent
